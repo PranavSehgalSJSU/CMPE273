@@ -2,19 +2,19 @@
     Open folder Module 8 & run "python RepCon.py"
 
 # Simple architecture diagram.
-    ![](./imgs/Module8ArcDiagram.png)
+![](./imgs/Module8ArcDiagram.png)
 
 # Evidence of successful replication.
-    ![](./imgs/SucReplication.png)
+![](./imgs/SucReplication.png)
 
 # Evidence of the stale-read test.
-    ![](./imgs/StaleRead.png)
+![](./imgs/StaleRead.png)
 
 # Evidence that replicas converge after replication resumes.
-    ![](./imgs/ConvergeAfterResume.png)
+![](./imgs/ConvergeAfterResume.png)
 
 # Screenshots, logs, or terminal output showing the implementation working.
-    ![](./imgs/FullRUn.png)
+![](./imgs/FullRUn.png)
 
 # A short 3–5 sentence reflection answering:
     "What tradeoff exists between reading quickly from a replica and guaranteeing that the reader sees the latest value?"
