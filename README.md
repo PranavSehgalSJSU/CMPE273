@@ -11,3 +11,9 @@
     Has it's own README.md showing required deliverables
 # Module 6
     Has it's own README.md showing required deliverables
+# Module 7
+    Has it's own README.md showing required deliverables
+# Module 8
+    Has it's own README.md showing required deliverables
+# Module 9
+    Has it's own README.md showing required deliverables
