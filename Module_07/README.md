@@ -20,4 +20,6 @@ Included above
     Why are timestamps alone not enough to guarantee correct event ordering in a distributed system?
     
 
-    Computer clocks naturally drift apart and never run at the exact same speed, meaning timestamps across different machines can be outta sync. If two events happen at the same time on different computers, a timestamp can't tell you which one occured first. Due to this, distributed systems use version numbers or sequence counters instead of wall clock time to keep events in the correct order.
+    Computer clocks naturally drift apart and never run at the exact same speed, meaning timestamps across different machines can be outta sync.
+    If two events happen at the same time on different computers, a timestamp can't tell you which one occured first.
+    Due to this, distributed systems use version numbers or sequence counters instead of wall clock time to keep events in the correct order.
